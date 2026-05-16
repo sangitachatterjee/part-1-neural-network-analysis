@@ -1,0 +1,6 @@
+experiment,hidden_layers,activation,learning_rate,batch_size,epochs,train_loss,train_accuracy,test_loss,test_accuracy
+Exp4_Tanh,"[32, 16]",tanh,0.001,32,60,0.0421,0.9875,0.0648,0.9875
+Exp1_Baseline,"[32, 16]",relu,0.001,32,60,0.0415,0.985,0.0568,0.985
+Exp2_Deep_Wide,"[64, 32, 16]",relu,0.001,32,60,0.0429,0.985,0.061,0.985
+Exp5_Large_Batch,"[32, 16]",relu,0.001,128,80,0.0432,0.985,0.0564,0.985
+Exp3_High_LR,"[32, 16]",relu,0.05,32,60,0.0245,0.9925,0.1003,0.98
